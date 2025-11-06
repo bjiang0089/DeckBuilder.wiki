@@ -1,0 +1,6 @@
+From the root of the project, run the following on the command line to run the example
+ `mvn compile exec:java -Dexec.mainClass=APITutorial`
+
+This is being used to spot test
+
+Search function has been updated to allow for advanced search syntax like oracle searching with regex.
